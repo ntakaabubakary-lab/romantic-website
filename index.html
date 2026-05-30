@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Date Proposal ❤️</title>
+
+<style>
+body{
+font-family:Arial;
+background:#ffdde1;
+text-align:center;
+padding-top:100px;
+}
+
+.container{
+background:white;
+padding:30px;
+border-radius:20px;
+width:80%;
+max-width:500px;
+margin:auto;
+box-shadow:0 0 20px rgba(0,0,0,0.2);
+}
+
+button{
+padding:12px 25px;
+font-size:18px;
+margin:10px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+.yes{
+background:green;
+color:white;
+}
+
+.no{
+background:red;
+color:white;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Will you go on a date with me? ❤️</h1>
+
+<button class="yes" onclick="yesAnswer()">YES</button>
+
+<button class="no" onclick="moveButton(this)">NO</button>
+
+<p id="message"></p>
+
+</div>
+
+<script>
+
+function yesAnswer(){
+document.getElementById("message").innerHTML =
+"WAIT YOU ACTUALLY SAID YES?? 😭❤️ <br><br> Be ready by 6 PM 😂";
+}
+
+function moveButton(btn){
+btn.style.position="absolute";
+btn.style.top=Math.random()*400+"px";
+btn.style.left=Math.random()*800+"px";
+}
+
+</script>
+
+</body>
+</html>
